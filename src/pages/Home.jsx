@@ -4,15 +4,19 @@ import Brands from '../components/Brands'
 import VideoBox from '../components/VideoBox'
 import Benifits from '../components/Benifits'
 import OurCourse from '../components/OurCourse'
+import Testomonials from '../components/Testomonials'
+import Pricing from '../components/Pricing'
 
 const Home = () => {
   return (
-    <div className='w-full md:w-[1227px] mx-auto h-screen'>
+    <div className='w-[358px] md:w-[1250px] mx-auto '>
         <HeroSection/>
         <Brands/>
         <VideoBox/>
         <Benifits/>
         <OurCourse/>
+        <Testomonials/>
+        <Pricing/>
     </div>
   )
 }

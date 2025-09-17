@@ -8,7 +8,7 @@ import netflix from "../assets/netflix.png";
 
 const Brands = () => {
   return (
-    <div className="w-[90%] md:w-[1227px] bg-[#FCFCFD] mx-auto shadow rounded-lg md:my-10">
+    <div className="w-full bg-[#FCFCFD] mx-auto shadow rounded-lg md:my-10">
       <div className="grid grid-cols-3 md:grid-cols-6 divide-x divide-gray-200">
         {/* Always visible */}
         <div className="flex justify-center items-center py-3">

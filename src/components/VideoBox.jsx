@@ -16,7 +16,7 @@ const VideoBox = () => {
 //   };
 
   return (
-    <div className="relative flex justify-center items-center w-full md:w-[1227px]  mx-auto bg-white rounded-lg shadow-lg overflow-hidden">
+    <div className="relative flex justify-center items-center mt-10  mx-auto bg-white rounded-lg shadow-lg overflow-hidden">
       {/* Video */}
       {/* <video
         ref={videoRef}
@@ -25,7 +25,7 @@ const VideoBox = () => {
         muted
       /> */}
 
-      <img src={videoThumbnail} alt="" className="w-full h-[509px] object-cover rounded-lg"/>
+      <img src={videoThumbnail} alt="" className="w-full object-cover rounded-lg"/>
 
       {/* Play/Pause Button Overlay */}
       {/* <button
