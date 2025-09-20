@@ -6,6 +6,7 @@ import Benifits from '../components/Benifits'
 import OurCourse from '../components/OurCourse'
 import Testomonials from '../components/Testomonials'
 import Pricing from '../components/Pricing'
+import FAQ from '../components/FAQ'
 
 const Home = () => {
   return (
@@ -17,6 +18,7 @@ const Home = () => {
         <OurCourse/>
         <Testomonials/>
         <Pricing/>
+        <FAQ/>
     </div>
   )
 }
