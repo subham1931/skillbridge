@@ -4,7 +4,7 @@ import logo from "../assets/image.png";
 
 const Navbar = () => {
   return (
-    <div className="md:w-full py-3 text-[13px] border-b border-gray-200 cursor-pointer mt-2">
+    <div className="md:w-full py-3 text-[13px] border-b bg-red-400 border-gray-200 cursor-pointer mt-2">
       <div className="w-[358px] md:w-[1248px] flex justify-between mx-auto">
         {/* Left side: Logo + Nav */}
         <div className="flex justify-center items-center gap-2">
