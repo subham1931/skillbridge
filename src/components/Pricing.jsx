@@ -21,7 +21,7 @@ const Pricing = () => {
         </div>
       </div>
 
-      <div className="bg-white p-10 mt-5 rounded-lg">
+      <div className="md:bg-white  md:p-10 mt-5 rounded-lg">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-10">
           {/* Card 1 */}
           <div className="bg-gray-100 p-7 flex-1 justify-center items-center rounded-lg">

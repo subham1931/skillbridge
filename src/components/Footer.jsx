@@ -14,8 +14,8 @@ const icon = [
 
 const Footer = () => {
   return (
-    <div className="md:w-full py-3 bg-white text-[15px] cursor-pointer">
-      <div className="w-[358px] md:w-[1248px] mx-auto ">
+    <div className="w-full py-3 bg-white text-[15px] cursor-pointer">
+      <div className="w-full px-5 md:px-15">
         <div className="flex flex-col md:flex-row gap-5 justify-between border-b border-gray-200 py-10">
           {" "}
           <div className="flex flex-col gap-3">

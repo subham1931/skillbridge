@@ -10,7 +10,8 @@ import FAQ from '../components/FAQ'
 
 const Home = () => {
   return (
-    <div className='w-[358px] md:w-[1250px] mx-auto '>
+    // <div className='w-[358px] md:w-[1280px] lg:w-[1600px] mx-auto '>
+    <div className='w-full px-5 md:px-15'>
         <HeroSection/>
         <Brands/>
         <VideoBox/>

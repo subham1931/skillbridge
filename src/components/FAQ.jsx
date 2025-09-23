@@ -22,7 +22,7 @@ const FAQ = () => {
   };
   return (
     <div className="bg-white w-full rounded-md p-5 mb-20">
-      <div className="flex flex-col md:flex-row gap-10 md:gap-20">
+      <div className="flex flex-col lg:flex-row gap-10 md:gap-20">
         <div className="md:p-10 flex flex-col items-start justify-start gap-4">
           <div>
             <h1 className="text-3xl font-bold">Frequently Asked Questions</h1>

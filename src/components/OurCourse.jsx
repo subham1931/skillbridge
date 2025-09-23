@@ -41,7 +41,7 @@ const cards = [
 const OurCourse = () => {
   return (
     <div className="py-20">
-      <h1 className="text-3xl font-bold">Oue Course</h1>
+      <h1 className="text-3xl font-bold">Our Course</h1>
       <div className="flex md:flex-row flex-col justify-between items-start md:items-center gap-5 mt-10">
         <p className="flex-1 ">
           Lorem ipsum, dolor sit amet consectetur adipisicing elit. Molestias
